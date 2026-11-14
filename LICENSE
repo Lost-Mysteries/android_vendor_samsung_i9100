@@ -1,0 +1,13 @@
+Exynos Theseus: licensing
+
+Copyright (C) 2026 Wilson Ying <wilson@exynos-theseus.org>
+
+Each file written for Exynos Theseus states its license with an SPDX-License-Identifier line
+where the file format allows it. Files without one follow the rules below.
+
+- Makefiles written for Exynos Theseus (BoardConfigVendor.mk, i9100-vendor.mk): Apache-2.0,
+  see LICENSES/Apache-2.0.txt
+
+NOT covered: everything under proprietary/. Those files are the copyright of their owners
+(Samsung, Broadcom and others) and are not licensed by this repository. They are unmodified
+copies from the stock firmware; proprietary/SHA256SUMS lists their hashes.
