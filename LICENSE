@@ -11,3 +11,9 @@ where the file format allows it. Files without one follow the rules below.
 NOT covered: everything under proprietary/. Those files are the copyright of their owners
 (Samsung, Broadcom and others) and are not licensed by this repository. They are unmodified
 copies from the stock firmware; proprietary/SHA256SUMS lists their hashes.
+
+The exception is proprietary/vendor/firmware/s5p-mfc.fw (Samsung's MFC v5 firmware), an unmodified
+copy from linux-firmware (https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git).
+Samsung permits its use and redistribution with Exynos devices under the terms in
+proprietary/LICENSE.s5p-mfc, which is copied unmodified from the same repository. It is loaded by the
+kernel at run time from /vendor/firmware and is not part of the kernel image.

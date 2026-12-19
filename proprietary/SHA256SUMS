@@ -1,3 +1,5 @@
+78f9d7042f96a85be7b3a7237ccf3b287ba5c4c0770bd07f5a968724c5c4f7dd  ./LICENSE.s5p-mfc
 8fa27574ed87f1a6a30148eacf0e75bff72c734d11ebe4c326009e8db8e4e09b  ./vendor/firmware/brcm/BCM4330B1.hcd
 462e89e7bcf1f4fd701933d9cb80e795acca27a7c80300e42661d7e3bc6f5ea7  ./vendor/firmware/brcm/brcmfmac4330-sdio.bin
 dafdf524e88000324a4102e3cb35fc0c9b6392bb500eed7b7a78cada594a98b8  ./vendor/firmware/brcm/brcmfmac4330-sdio.samsung,i9100.txt
+d4994caeae4b76002a9fc566dbebd5f42906f9c9b97c60b007e2474acfa15e10  ./vendor/firmware/s5p-mfc.fw
