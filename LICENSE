@@ -9,8 +9,12 @@ where the file format allows it. Files without one follow the rules below.
   see LICENSES/Apache-2.0.txt
 
 NOT covered: everything under proprietary/. Those files are the copyright of their owners
-(Samsung, Broadcom and others) and are not licensed by this repository. They are unmodified
+(Samsung, Broadcom, CSR and others) and are not licensed by this repository. They are unmodified
 copies from the stock firmware; proprietary/SHA256SUMS lists their hashes.
+
+proprietary/vendor/firmware/gsd4t.bin (the CSR GSD4t GPS tracker firmware) is not a separate file
+in the stock firmware: it is an unmodified byte range of the stock /system/lib/hw/gps.exynos4.so
+(the data object gsd4t_image).
 
 The exception is proprietary/vendor/firmware/s5p-mfc.fw (Samsung's MFC v5 firmware), an unmodified
 copy from linux-firmware (https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git).
